@@ -1,22 +1,10 @@
 # NetDesk
 
-A Bangla-first AI support and dues desk for small internet service providers (ISPs) in Bangladesh.
-Customers ask about bills and outages in Bangla and get answers from the ISP's own records;
-staff get a complaint queue and dues by area. Phitron final project.
+A Bangla-first support desk prototype for small internet service providers in Bangladesh. Built for a Phitron course project with FastAPI and PostgreSQL/pgvector. It explores how customers can ask about billing and outages using ISP records, and how staff can triage complaints.
 
-> **Status:** Phase 1 (foundation) of the roadmap in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md).
-> Features below the foundation are not built yet.
+**Project status:** Prototype with a local setup and synthetic demo data. This is not a production service. Start with the quickstart below; a public deployment and demo video are not presented here as verified.
 
-## Submission links
-
-| What | Link |
-| --- | --- |
-| Live API docs (Swagger) | _TODO: Render URL + `/docs` (Phase 9)_ |
-| Video demonstration | _TODO: Google Drive link (Phase 10)_ |
-| Source code | https://github.com/shohidul-code/NetDesk |
-
-**Cold start:** the live API runs on Render's free tier, which sleeps after 15 minutes without
-traffic. The first request can take up to a minute; after that it responds normally.
+**Evaluation:** The [first baseline](docs/EVAL_RESULTS_v1.md) used 20 synthetic cases and did not clear its release gates. See the report for what worked and what still needs improvement.
 
 ## Quickstart (local)
 
@@ -83,7 +71,6 @@ and an MCP server. Details: [docs/PROPOSAL.md](docs/PROPOSAL.md) §6.
 
 - Single-tenant: one deployment per ISP. Multi-tenancy is planned before a 4th paying customer.
 - All seed and demo data is synthetic. No real customer data.
-- The free Render tier sleeps when idle (see the cold-start note above).
 - Pricing and market figures are hypotheses until validated by ISP interviews.
 
 ## AI assistance
